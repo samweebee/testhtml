@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Builders of Iowa | Shaping the Skyline</title>
+    <meta name="description" content="Empowering Eastern Iowa's students with the tools, knowledge, and hands-on experience to build debt-free, high-impact careers in the trades.">
+    
+    <!-- Google Fonts for Modern/Geometric Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#0A0A0A',
+                            white: '#FFFFFF',
+                            accent: '#FFD700', // A stark, industrial safety-yellow
+                            gray: '#F5F5F5',
+                            darkgray: '#222222'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Agency-style minimalist details */
+        body { background-color: #FFFFFF; color: #0A0A0A; }
+        .geometric-border { border: 2px solid #0A0A0A; }
+        .geometric-border-t { border-top: 2px solid #0A0A0A; }
+        .geometric-border-b { border-bottom: 2px solid #0A0A0A; }
+        .geometric-border-r { border-right: 2px solid #0A0A0A; }
+        .hover-invert:hover { background-color: #0A0A0A; color: #FFFFFF; transition: all 0.2s ease; }
+        .hover-accent:hover { background-color: #FFD700; color: #0A0A0A; border-color: #0A0A0A; transition: all 0.2s ease; }
+        
+        /* Ensure crisp rendering */
+        * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    </style>
+</head>
+<body class="font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- HEADER -->
+    <header class="w-full geometric-border-b bg-brand-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
+            <div class="font-display font-bold text-2xl tracking-tight uppercase flex items-center gap-3">
+                <div class="w-12 h-12 bg-brand-black text-brand-white flex items-center justify-center text-xs geometric-border font-sans">
+                    FBI
+                </div>
+                Future Builders<br><span class="text-brand-gray-500 text-sm font-sans font-medium">Of Iowa</span>
+            </div>
+            <nav class="hidden md:flex gap-8 font-medium text-sm uppercase tracking-wide">
+                <a href="#mission" class="hover:text-brand-accent transition-colors">Mission</a>
+                <a href="#impact" class="hover:text-brand-accent transition-colors">Impact</a>
+                <a href="#events" class="hover:text-brand-accent transition-colors">Events</a>
+                <a href="#board" class="hover:text-brand-accent transition-colors">Leadership</a>
+            </nav>
+            <a href="mailto:Amy.futurebuildersiowa@gmail.com" class="hidden md:inline-block px-6 py-3 bg-brand-black text-brand-white font-display font-semibold uppercase tracking-widest text-sm hover-accent geometric-border">
+                Get Involved
+            </a>
+            <button class="md:hidden p-2 geometric-border bg-brand-black text-brand-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="w-full bg-brand-gray geometric-border-b relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 min-h-[80vh]">
+            <div class="px-6 lg:px-12 py-20 lg:py-32 flex flex-col justify-center border-r-0 lg:geometric-border-r relative z-10">
+                <h1 class="font-display text-5xl md:text-7xl font-bold leading-[1.1] tracking-tight uppercase mb-8">
+                    Shape the <br>Skyline.<br>
+                    <span class="text-brand-accent" style="-webkit-text-stroke: 2px #0A0A0A;">Build a Life.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-brand-darkgray max-w-md mb-12 font-medium leading-relaxed">
+                    Empowering Eastern Iowa’s students with the tools, knowledge, and hands-on experience to forge high-impact, debt-free careers in the trades.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#events" class="px-8 py-4 bg-brand-accent text-brand-black font-display font-bold uppercase tracking-widest text-sm geometric-border hover:bg-brand-black hover:text-brand-white transition-all text-center">
+                        Explore Events
+                    </a>
+                    <a href="#partners" class="px-8 py-4 bg-transparent text-brand-black font-display font-bold uppercase tracking-widest text-sm geometric-border hover-invert text-center">
+                        Become a Partner
+                    </a>
+                </div>
+            </div>
+            <div class="bg-brand-darkgray relative min-h-[400px] lg:min-h-full">
+                <div class="absolute inset-0 flex items-center justify-center p-12">
+                    <div class="text-brand-gray text-center opacity-50 font-display uppercase tracking-widest text-sm text-center max-w-xs">
+                        [ Interactive Trades Action Shot Placeholder ]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO FEATURE SECTION -->
+    <section class="w-full bg-brand-black text-brand-white geometric-border-b py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5 flex flex-col justify-center">
+                <h2 class="font-display text-4xl md:text-5xl font-bold uppercase mb-6 tracking-tight">
+                    Experience is the Best Teacher.
+                </h2>
+                <div class="w-12 h-1 bg-brand-accent mb-8"></div>
+                <p class="text-brand-gray text-lg mb-6 leading-relaxed">
+                    "Build My Future is exposure. It's an opportunity." We aren't just talking about careers; we are putting the tools directly into the hands of the next generation.
+                </p>
+                <p class="text-brand-gray text-lg mb-8 leading-relaxed">
+                    With an economy currently short 295,000 tradespeople, the quickest path to a stable, lucrative career—without the burden of college debt—is right here.
+                </p>
+            </div>
+            <div class="lg:col-span-7">
+                <div class="geometric-border border-brand-white bg-brand-darkgray aspect-video relative group cursor-pointer overflow-hidden">
+                    <video class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity duration-500" controls poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3Crect width='1' height='1' fill='%23222'/%3E%3C/svg%3E">
+                        <source src="Build_My_Future_Client_D1.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                        <div class="w-20 h-20 bg-brand-accent geometric-border text-brand-black flex items-center justify-center rounded-full group-hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8 ml-2" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STRATEGIC FOUNDATION -->
+    <section id="mission" class="w-full bg-brand-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-16 geometric-border-b">
+            <h2 class="font-display text-3xl font-bold uppercase tracking-tight">Strategic Foundation</h2>
+        </div>
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3">
+            <div class="p-8 lg:p-12 geometric-border-b md:geometric-border-r md:geometric-border-b-0 hover:bg-brand-gray transition-colors">
+                <div class="w-12 h-12 geometric-border bg-brand-accent mb-8 flex items-center justify-center font-display font-bold">01</div>
+                <h3 class="font-display text-2xl font-bold uppercase mb-4">The Mission</h3>
+                <p class="text-brand-darkgray leading-relaxed">
+                    To empower and educate students in Eastern Iowa about the vast array of opportunities available in construction and related industries, acting as a bridge between potential talent and real-world application.
+                </p>
+            </div>
+            <div class="p-8 lg:p-12 geometric-border-b md:geometric-border-r md:geometric-border-b-0 hover:bg-brand-gray transition-colors">
+                <div class="w-12 h-12 geometric-border bg-brand-white mb-8 flex items-center justify-center font-display font-bold">02</div>
+                <h3 class="font-display text-2xl font-bold uppercase mb-4">The Vision</h3>
+                <p class="text-brand-darkgray leading-relaxed">
+                    To transform perceptions of construction careers. We envision a future where every student, regardless of background, embraces the incredible potential of these fields through inclusive learning environments and hands-on experiences.
+                </p>
+            </div>
+            <div class="p-8 lg:p-12 geometric-border-b md:geometric-border-b-0 hover:bg-brand-gray transition-colors">
+                <div class="w-12 h-12 geometric-border bg-brand-black text-brand-white mb-8 flex items-center justify-center font-display font-bold">03</div>
+                <h3 class="font-display text-2xl font-bold uppercase mb-4">The Impact</h3>
+                <p class="text-brand-darkgray leading-relaxed">
+                    Strong employers keep the economy stable. By actively mitigating the workforce deficit, we ensure the corridor area remains prosperous, resilient, and built on local, highly-skilled talent.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE OBJECTIVES (THE YELLOW STATS BLOCK) -->
+    <section id="impact" class="w-full bg-brand-accent py-24 geometric-border-b">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="mb-16">
+                <h2 class="font-display text-4xl md:text-5xl font-bold uppercase tracking-tight mb-4 text-brand-black">Who We Serve</h2>
+                <div class="w-24 h-2 bg-brand-black"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between min-h-[250px] hover:-translate-y-2 transition-transform">
+                    <h4 class="font-display text-3xl font-bold">7th-12th Grade</h4>
+                    <p class="font-bold uppercase text-xs tracking-widest mt-4">Students Served</p>
+                    <p class="text-xs mt-4 text-brand-darkgray uppercase font-medium leading-relaxed">Exposing middle and high school students to high-growth career opportunities.</p>
+                </div>
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between min-h-[250px] hover:-translate-y-2 transition-transform">
+                    <h4 class="font-display text-3xl font-bold">Hands-On</h4>
+                    <p class="font-bold uppercase text-xs tracking-widest mt-4">Experiential Learning</p>
+                    <p class="text-xs mt-4 text-brand-darkgray uppercase font-medium leading-relaxed">Providing direct contact with tools, equipment, and industry professionals.</p>
+                </div>
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between min-h-[250px] hover:-translate-y-2 transition-transform">
+                    <h4 class="font-display text-3xl font-bold">Inclusive</h4>
+                    <p class="font-bold uppercase text-xs tracking-widest mt-4">Diversity & Equity</p>
+                    <p class="text-xs mt-4 text-brand-darkgray uppercase font-medium leading-relaxed">Ensuring all students have equal access to fulfilling careers in construction.</p>
+                </div>
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between min-h-[250px] hover:-translate-y-2 transition-transform">
+                    <h4 class="font-display text-3xl font-bold">295,000</h4>
+                    <p class="font-bold uppercase text-xs tracking-widest mt-4">Worker Shortage</p>
+                    <p class="text-xs mt-4 text-brand-darkgray uppercase font-medium leading-relaxed">Combating the national deficit by building a local talent pipeline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOARD OF DIRECTORS SECTION -->
+    <section id="board" class="w-full bg-brand-white py-24 geometric-border-b">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <h2 class="font-display text-3xl md:text-4xl font-bold uppercase tracking-tight mb-4 text-brand-black">Board of Directors</h2>
+            <p class="text-brand-darkgray font-medium uppercase tracking-widest text-sm mb-12">Future Builders of Iowa Leadership</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10">
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">Andy Becker</h4>
+                    <p class="text-sm text-brand-darkgray font-medium">Stonegate Custom Homes – CR</p>
+                </div>
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">Dave Becicka</h4>
+                    <p class="text-sm text-brand-darkgray font-medium">Kirkwood Community College - CR</p>
+                </div>
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">GT Karr</h4>
+                    <p class="text-sm text-brand-darkgray font-medium">Sueppel’s Building & Remodeling – IC</p>
+                </div>
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">Aaron McGlynn</h4>
+                    <p class="text-sm text-brand-darkgray font-medium">Kirkwood Community College – IC</p>
+                </div>
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">Melisa Olson</h4>
+                    <p class="text-sm text-brand-darkgray font-medium leading-tight">Greater Cedar Rapids Housing & Building Association - CR</p>
+                </div>
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">Tim Ruth</h4>
+                    <p class="text-sm text-brand-darkgray font-medium">McCreedy Ruth Construction – IC</p>
+                </div>
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">Ali Salow</h4>
+                    <p class="text-sm text-brand-darkgray font-medium leading-tight">Greater Iowa City Area Home Builders Association – IC</p>
+                </div>
+                <div class="border-l-4 border-brand-accent pl-6">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-black">Shawn Wright</h4>
+                    <p class="text-sm text-brand-darkgray font-medium">Ascentra Credit Union – QC</p>
+                </div>
+                
+                <div class="lg:col-span-1 geometric-border bg-brand-black text-brand-white p-6 flex flex-col justify-center">
+                    <h4 class="font-display text-xl font-bold uppercase text-brand-accent">Amy Pearson</h4>
+                    <p class="text-sm font-medium tracking-wide">Workforce Development Director</p>
+                    <p class="text-xs mt-1 text-brand-gray/70 uppercase">Future Builders of Iowa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENTS SECTION -->
+    <section id="events" class="w-full bg-brand-black text-brand-white geometric-border-b">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2">
+            <div class="p-8 lg:p-16 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-brand-white/20">
+                <div class="inline-block px-4 py-1 border border-brand-accent text-brand-accent text-xs font-bold uppercase tracking-widest w-max mb-6 tracking-tighter">Eastern Iowa Showcase</div>
+                <h2 class="font-display text-4xl md:text-5xl font-bold uppercase tracking-tight mb-6">Build My Future 2026</h2>
+                <p class="text-brand-gray mb-10 leading-relaxed text-sm lg:text-base">
+                    Hosted by Future Builders of Iowa and local associations, this event gives 7th-12th grade students an opportunity to spend the day in the construction industry through an <span class="text-brand-accent">interactive showcase</span>. Industry partners provide hands-on activities including educational displays, equipment operation, and learning labs.
+                </p>
+                <div class="space-y-4 mb-4 font-mono text-sm uppercase tracking-wide">
+                    <div class="flex items-center gap-4"><span class="text-brand-accent w-24">Date:</span> Tuesday, April 28, 2026</div>
+                    <div class="flex items-center gap-4"><span class="text-brand-accent w-24">Time:</span> 9:00 AM - 2:00 PM</div>
+                    <div class="flex items-start gap-4"><span class="text-brand-accent w-24">Location:</span> <span>Hawkeye Downs Expo Center<br>Cedar Rapids, IA</span></div>
+                </div>
+            </div>
+            <div class="p-8 lg:p-16 flex flex-col justify-center bg-[#111]">
+                <h3 class="font-display text-2xl font-bold uppercase mb-8 text-brand-accent">Student Registration</h3>
+                <p class="text-brand-gray mb-8">All Eastern Iowa schools are invited to attend. Lunch is provided for participants. Discover the pride of creating something with your own hands.</p>
+                <div class="flex flex-col gap-4">
+                    <a href="mailto:Amy.futurebuildersiowa@gmail.com" class="w-full py-5 border border-brand-white text-brand-white font-display font-bold uppercase tracking-widest text-sm hover:bg-brand-white hover:text-brand-black transition-colors text-center">Register Your School</a>
+                    <p class="text-[10px] uppercase text-brand-gray/50 text-center tracking-widest">Sign up by March 24, 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPONSORSHIP OPPORTUNITIES (LEVELS) -->
+    <section id="sponsorship-levels" class="w-full bg-brand-gray py-24 geometric-border-b">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="mb-16">
+                <h2 class="font-display text-4xl font-bold uppercase tracking-tight mb-4">Support the Trades</h2>
+                <p class="text-brand-darkgray font-medium uppercase tracking-widest text-xs">Partner with Future Builders of Iowa</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Master -->
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between hover:bg-brand-accent transition-colors group">
+                    <div class="flex flex-col h-full">
+                        <h4 class="font-display text-2xl font-bold uppercase mb-6">Master</h4>
+                        <ul class="text-[11px] uppercase font-bold tracking-tight space-y-3 text-brand-darkgray/70 group-hover:text-brand-black flex-grow">
+                            <li>• Large logo on t-shirt</li>
+                            <li>• Professional Recorded Interview</li>
+                            <li>• Expo Hall Banner (Provided)</li>
+                            <li>• Website Link & Feature</li>
+                            <li>• 10' x 20' Exhibitor Booth</li>
+                        </ul>
+                        <div class="mt-8 pt-4 border-t border-brand-accent group-hover:border-brand-black">
+                            <span class="font-mono text-sm font-bold">$5,000</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Manager -->
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between hover:bg-brand-black hover:text-brand-white transition-colors group">
+                    <div class="flex flex-col h-full">
+                        <h4 class="font-display text-2xl font-bold uppercase mb-6">Project Manager</h4>
+                        <ul class="text-[11px] uppercase font-bold tracking-tight space-y-3 text-brand-darkgray/70 group-hover:text-brand-white flex-grow">
+                            <li>• Large logo on t-shirt</li>
+                            <li>• Professional Recorded Interview</li>
+                            <li>• Website Link & Feature</li>
+                            <li>• 10' x 20' Exhibitor Booth</li>
+                        </ul>
+                        <div class="mt-8 pt-4 border-t border-brand-accent">
+                            <span class="font-mono text-sm font-bold">$2,500</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Superintendent -->
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between hover:bg-brand-accent transition-colors group">
+                    <div class="flex flex-col h-full">
+                        <h4 class="font-display text-2xl font-bold uppercase mb-6">Superintendent</h4>
+                        <ul class="text-[11px] uppercase font-bold tracking-tight space-y-3 text-brand-darkgray/70 group-hover:text-brand-black flex-grow">
+                            <li>• Large logo on t-shirt</li>
+                            <li>• Social Media Thank You</li>
+                            <li>• Website Link & Feature</li>
+                            <li>• 10' x 20' Exhibitor Booth</li>
+                        </ul>
+                        <div class="mt-8 pt-4 border-t border-brand-accent group-hover:border-brand-black">
+                            <span class="font-mono text-sm font-bold">$1,500</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Foreman -->
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between hover:bg-brand-black hover:text-brand-white transition-colors group">
+                    <div class="flex flex-col h-full">
+                        <h4 class="font-display text-2xl font-bold uppercase mb-6">Foreman</h4>
+                        <ul class="text-[11px] uppercase font-bold tracking-tight space-y-3 text-brand-darkgray/70 group-hover:text-brand-white flex-grow">
+                            <li>• Medium logo on t-shirt</li>
+                            <li>• Social Media Thank You</li>
+                            <li>• Website Link & Feature</li>
+                            <li>• 10' x 20' Exhibitor Booth</li>
+                        </ul>
+                        <div class="mt-8 pt-4 border-t border-brand-accent">
+                            <span class="font-mono text-sm font-bold">$1,000</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Journeyman -->
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between hover:bg-brand-accent transition-colors group">
+                    <div class="flex flex-col h-full">
+                        <h4 class="font-display text-2xl font-bold uppercase mb-6">Journeyman</h4>
+                        <ul class="text-[11px] uppercase font-bold tracking-tight space-y-3 text-brand-darkgray/70 group-hover:text-brand-black flex-grow">
+                            <li>• Small logo on t-shirt</li>
+                            <li>• Website Link & Feature</li>
+                            <li>• 10' x 10' Exhibitor Booth</li>
+                        </ul>
+                        <div class="mt-8 pt-4 border-t border-brand-accent group-hover:border-brand-black">
+                            <span class="font-mono text-sm font-bold">$500</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Apprentice -->
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between hover:bg-brand-black hover:text-brand-white transition-colors group">
+                    <div class="flex flex-col h-full">
+                        <h4 class="font-display text-2xl font-bold uppercase mb-6">Apprentice</h4>
+                        <ul class="text-[11px] uppercase font-bold tracking-tight space-y-3 text-brand-darkgray/70 group-hover:text-brand-white flex-grow">
+                            <li>• Small logo on t-shirt</li>
+                            <li>• Small logo on Website</li>
+                            <li>• 10' x 10' Exhibitor Booth</li>
+                        </ul>
+                        <div class="mt-8 pt-4 border-t border-brand-accent">
+                            <span class="font-mono text-sm font-bold">$250</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Friend of Industry -->
+                <div class="bg-brand-white p-8 geometric-border flex flex-col justify-between hover:bg-brand-accent transition-colors group lg:col-span-2">
+                    <div class="flex flex-col h-full">
+                        <h4 class="font-display text-2xl font-bold uppercase mb-6">Friend of Industry</h4>
+                        <p class="text-[11px] uppercase font-bold tracking-tight text-brand-darkgray/70 group-hover:text-brand-black flex-grow">Your contribution helps us keep these events free for schools and students across Eastern Iowa. All levels include name recognition on event materials.</p>
+                        <div class="mt-8 pt-4 border-t border-brand-accent group-hover:border-brand-black">
+                            <span class="font-mono text-sm font-bold">Variable Contribution</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPONSORS HIERARCHY GRID -->
+    <section id="partners" class="w-full bg-brand-white py-24 geometric-border-b">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="text-center mb-20">
+                <h2 class="font-display text-4xl font-bold uppercase tracking-tight mb-4">Our Partners</h2>
+                <p class="text-brand-darkgray font-medium uppercase tracking-widest text-xs">Investing in the Future of the Trades</p>
+            </div>
+
+            <!-- TIER 1: MASTER (Logo Focused) -->
+            <div class="mb-20">
+                <h3 class="font-display text-sm font-bold uppercase tracking-[0.2em] text-brand-darkgray border-b-2 border-brand-accent inline-block pb-1 mb-10">Master Level Sponsors</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="aspect-video bg-brand-gray geometric-border flex items-center justify-center p-8 group hover:bg-brand-accent transition-colors">
+                        <span class="text-xs font-mono font-bold uppercase text-brand-darkgray opacity-40 group-hover:opacity-100">[ Master Logo A ]</span>
+                    </div>
+                    <div class="aspect-video bg-brand-gray geometric-border flex items-center justify-center p-8 group hover:bg-brand-accent transition-colors">
+                        <span class="text-xs font-mono font-bold uppercase text-brand-darkgray opacity-40 group-hover:opacity-100">[ Master Logo B ]</span>
+                    </div>
+                    <div class="aspect-video bg-brand-gray geometric-border flex items-center justify-center p-8 group hover:bg-brand-accent transition-colors">
+                        <span class="text-xs font-mono font-bold uppercase text-brand-darkgray opacity-40 group-hover:opacity-100">[ Master Logo C ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIER 2: PROJECT MANAGER (Logo Focused) -->
+            <div class="mb-20">
+                <h3 class="font-display text-sm font-bold uppercase tracking-[0.2em] text-brand-darkgray border-b-2 border-brand-accent inline-block pb-1 mb-10">Project Manager Level</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="aspect-[3/2] bg-brand-gray geometric-border flex items-center justify-center p-4 group hover:bg-brand-black transition-colors">
+                        <span class="text-[10px] font-mono font-bold uppercase text-brand-darkgray/50 group-hover:text-brand-white group-hover:opacity-100">[ PM Logo A ]</span>
+                    </div>
+                    <div class="aspect-[3/2] bg-brand-gray geometric-border flex items-center justify-center p-4 group hover:bg-brand-black transition-colors">
+                        <span class="text-[10px] font-mono font-bold uppercase text-brand-darkgray/50 group-hover:text-brand-white group-hover:opacity-100">[ PM Logo B ]</span>
+                    </div>
+                    <div class="aspect-[3/2] bg-brand-gray geometric-border flex items-center justify-center p-4 group hover:bg-brand-black transition-colors">
+                        <span class="text-[10px] font-mono font-bold uppercase text-brand-darkgray/50 group-hover:text-brand-white group-hover:opacity-100">[ PM Logo C ]</span>
+                    </div>
+                    <div class="aspect-[3/2] bg-brand-gray geometric-border flex items-center justify-center p-4 group hover:bg-brand-black transition-colors">
+                        <span class="text-[10px] font-mono font-bold uppercase text-brand-darkgray/50 group-hover:text-brand-white group-hover:opacity-100">[ PM Logo D ]</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOWER TIERS: TEXT HIERARCHY -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 border-t pt-16 border-brand-gray">
+                
+                <!-- Superintendent -->
+                <div class="lg:col-span-4">
+                    <h3 class="font-display text-xs font-bold uppercase tracking-widest text-brand-black mb-6">Superintendent Level</h3>
+                    <ul class="space-y-3 font-display text-lg font-semibold uppercase leading-tight">
+                        <li class="hover:text-brand-accent transition-colors cursor-default">Modern Construction Group</li>
+                        <li class="hover:text-brand-accent transition-colors cursor-default">River City Electric</li>
+                        <li class="hover:text-brand-accent transition-colors cursor-default">Ironworks Structural</li>
+                        <li class="hover:text-brand-accent transition-colors cursor-default">Foundation Partners</li>
+                    </ul>
+                </div>
+
+                <!-- Foreman -->
+                <div class="lg:col-span-3">
+                    <h3 class="font-display text-xs font-bold uppercase tracking-widest text-brand-darkgray mb-6">Foreman Level</h3>
+                    <ul class="space-y-3 font-display text-base font-medium uppercase leading-tight">
+                        <li>Standard Drywall</li>
+                        <li>Corridor HVAC</li>
+                        <li>Apex Masonry</li>
+                        <li>Legacy Plumbing</li>
+                        <li>Precision Carpentry</li>
+                    </ul>
+                </div>
+
+                <!-- Journeyman / Apprentice -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="font-display text-[10px] font-bold uppercase tracking-widest text-brand-darkgray/60 mb-6">Journeyman</h3>
+                        <ul class="space-y-2 text-sm font-medium uppercase text-brand-darkgray">
+                            <li>Summit Paint</li>
+                            <li>Valley Tile</li>
+                            <li>Nexus Glass</li>
+                            <li>Eco Insulation</li>
+                            <li>DuraRoofing</li>
+                            <li>City Landscaping</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-[10px] font-bold uppercase tracking-widest text-brand-darkgray/60 mb-6">Apprentice & Friends</h3>
+                        <ul class="space-y-2 text-[11px] font-medium uppercase text-brand-darkgray/70">
+                            <li>Safety First Inc.</li>
+                            <li>Tools & More</li>
+                            <li>Rapid Hauling</li>
+                            <li>Supply Chain IA</li>
+                            <li>Friend of Industry A</li>
+                            <li>Friend of Industry B</li>
+                            <li>Friend of Industry C</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-24 text-center">
+                <p class="font-display text-sm font-bold uppercase mb-6">Want to see your brand here?</p>
+                <a href="mailto:Amy.futurebuildersiowa@gmail.com" class="inline-block px-12 py-5 geometric-border bg-brand-black text-brand-white font-display font-bold uppercase tracking-widest text-sm hover-accent transition-all">Download Sponsor Kit</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="w-full bg-brand-black text-brand-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1">
+                <div class="font-display font-bold text-xl tracking-tight uppercase mb-4">Future Builders<br>Of Iowa</div>
+                <p class="text-xs text-brand-gray leading-loose max-w-[200px]">Equipping the next generation of Eastern Iowa builders for prosperous communities.</p>
+            </div>
+            <div>
+                <h4 class="font-display font-bold uppercase tracking-widest text-sm text-brand-accent mb-4">Contact</h4>
+                <address class="not-italic text-sm text-brand-gray space-y-2">
+                    <p>Cedar Rapids & Iowa City, IA</p>
+                    <p><a href="mailto:Amy.futurebuildersiowa@gmail.com" class="hover:text-brand-white transition-colors">Amy.futurebuildersiowa@gmail.com</a></p>
+                </address>
+            </div>
+            <div>
+                <h4 class="font-display font-bold uppercase tracking-widest text-sm text-brand-accent mb-4">Quick Links</h4>
+                <ul class="text-sm text-brand-gray space-y-2 uppercase font-bold tracking-tighter">
+                    <li><a href="#mission" class="hover:text-brand-white transition-colors">Mission</a></li>
+                    <li><a href="#impact" class="hover:text-brand-white transition-colors">Who We Serve</a></li>
+                    <li><a href="#events" class="hover:text-brand-white transition-colors">Upcoming Events</a></li>
+                </ul>
+            </div>
+            <div class="flex flex-col items-start md:items-end justify-between">
+                <div class="text-left md:text-right">
+                   <h4 class="font-display font-bold uppercase tracking-widest text-sm text-brand-accent mb-4">Connect</h4>
+                   <p class="text-xs text-brand-gray">Building the backbone of our economy through exposure and education.</p>
+                </div>
+                <a href="#" class="mt-8 md:mt-0 text-xs uppercase font-bold tracking-widest border-b border-brand-accent pb-1">Back to Top ↑</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 pt-8 border-t border-brand-white/10 text-[10px] text-brand-gray/40 uppercase tracking-widest flex justify-between">
+            <span>&copy; 2026 Future Builders of Iowa.</span>
+            <span class="hidden sm:inline">Iowa Construction Workforce Development</span>
+        </div>
+    </footer>
+
+</body>
+</html>
